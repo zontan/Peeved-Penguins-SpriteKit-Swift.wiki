@@ -89,6 +89,7 @@ _finishing a playable build_
 _starting the polish_
 * Make level switching smooth and automatic
 * Make finishing all the levels satisfying
+* Animations/effects
 
 #### Week 6
 _submitting to the App Store_
