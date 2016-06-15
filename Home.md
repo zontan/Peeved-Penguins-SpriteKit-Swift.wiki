@@ -67,7 +67,7 @@ Also there are buttons.
 _planning your game_
 * Write design document (this file is recursive)
 * Figure out what the game scene will look like
-* Source art
+* Basic art
 
 #### Week 2
 _finishing a playable build_
