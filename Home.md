@@ -23,7 +23,7 @@
 Use a penguin-throwing catapult to destroy seals and complete ice-themed levels.
 
 #### Gameplay Mechanics
-To fire the penguin, the player pulls back on the catapult arm, with the penguin being thrown farther the further back the lever is pulled. The thrown penguin will collide and destroy obstacles and seals. The game is single-player and realtime.
+To fire the penguin, the player pulls back on the catapult arm, with the penguin being thrown farther the further back the lever is pulled. The thrown penguin will collide and destroy obstacles and seals.
 
 #### Level Design
 A typical level will contain some structures made of ice blocks, with seals scattered among or on top of them. 
